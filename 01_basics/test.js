@@ -6,10 +6,10 @@
 //     3. var
 
 
-const accountId = 1232121
-let accountEmail = "zahid khan"
-var accountpassword = 43432
+// const accountId = 1232121
+// let accountEmail = "zahid khan"
+// var accountpassword = 43432
 
-let accountstate 
+// let accountstate 
  
-console.table([accountId , accountEmail , accountpassword , accountstate])
+// console.table([accountId , accountEmail , accountpassword , accountstate])
